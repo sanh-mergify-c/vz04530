@@ -1,0 +1,9 @@
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = @lpar04530
+  refresh:
+    conditions:
+      - sender = @lpar04530
+queue_rules:
+  - name: default
